@@ -74,7 +74,7 @@
     "fast-copy": "^4.3.4",
     "home-assistant-js-websocket": "^9.9.0",
     "lit": "^3.3.3",
-    "memoize-one": "^6.0.0",
+    "memoize-one": "^7.0.0",
     "parse-duration": "^2.1.11"
   },
   "resolutions": {
