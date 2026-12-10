@@ -5181,10 +5181,10 @@ locate-path@^6.0.0:
   dependencies:
     p-locate "^5.0.0"
 
-lockgraph@^0.9.0:
-  version "0.9.1"
-  resolved "https://registry.yarnpkg.com/lockgraph/-/lockgraph-0.9.1.tgz#d2e744838c69fd3574b50df775dcaf399bfca7ed"
-  integrity sha512-hefi7BpOigWm+ENkjm+BKRl+WS4gdxX4xhonlbXHsq8+Bk1D6wT3YKPOGG2TczKV2r5enYj34LNaCGGXz+aaTw==
+lockgraph@^0.9.3:
+  version "0.9.3"
+  resolved "https://registry.yarnpkg.com/lockgraph/-/lockgraph-0.9.3.tgz#3d4bc62a07cc646a4f169b56c4ca44b6ff47ad42"
+  integrity sha512-v2jADMAqi9dSnbEx+o/160lwI94El05+dR173J8Hv97gqS2oexxX1YpbDrxCmDagDUCADYHEz8kYdhBALjhNCQ==
   dependencies:
     node-fetch-native "^1.6.7"
     pako "^3.0.3"
@@ -8209,15 +8209,15 @@ yargs@^18.0.0:
     y18n "^5.0.5"
     yargs-parser "^22.0.0"
 
-yarn-audit-fix@^11.1.0:
-  version "11.1.0"
-  resolved "https://registry.yarnpkg.com/yarn-audit-fix/-/yarn-audit-fix-11.1.0.tgz#e1eff738647833b87fe88a51f276b6b8d7076d7b"
-  integrity sha512-84QKIGfE+lQHF0786zB4c/4ETEjDJPuzh6KyMYpKIGx5MOq2JrrzLmrSNZyl5eB79m2pc400a31TZyaOdtn6Cw==
+yarn-audit-fix@^11.1.2:
+  version "11.1.3"
+  resolved "https://registry.yarnpkg.com/yarn-audit-fix/-/yarn-audit-fix-11.1.3.tgz#72d727e3c6c7777a7a556cebfbe34a8978fdd98b"
+  integrity sha512-BqIrOE3RdovNP19tBg6GlOxHZQDsfTV1Q/Cb0AkdF6ex4Xd/YNKaG/F64P533w1nCb+/vDhPot25CRyCHX/D1A==
   dependencies:
     "@types/semver" "^7.8.0"
     "@yarnpkg/libzip" "^3.2.2"
     fast-glob "^3.3.3"
-    lockgraph "^0.9.0"
+    lockgraph "^0.9.3"
     minimist "^1.2.8"
     semver "^7.8.5"
 
