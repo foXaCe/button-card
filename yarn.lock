@@ -6826,7 +6826,7 @@ rollup-plugin-typescript2@^0.37.0:
     semver "^7.5.4"
     tslib "^2.6.2"
 
-rollup@^4.70.1:
+rollup@^4.70.2:
   version "4.70.2"
   resolved "https://registry.yarnpkg.com/rollup/-/rollup-4.70.2.tgz#f904ba8d0fc35d3fcdba5dd37fbe59f5d377f704"
   integrity sha512-6+idIKZmqEkR8ELcsr4nQJ9oGkfEaBGPaEsw3GsFup8xJU70JVPaC0g8gFjyOmF202cpa0EtcuYN8azhxNizVA==
