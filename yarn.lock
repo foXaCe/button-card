@@ -5436,7 +5436,7 @@ parse-conflict-json@^6.0.0:
     just-diff "^6.0.0"
     just-diff-apply "^5.2.0"
 
-parse-duration@^2.2.1:
+parse-duration@^2.3.0:
   version "2.3.1"
   resolved "https://registry.yarnpkg.com/parse-duration/-/parse-duration-2.3.1.tgz#fdd8c8042d87814e0252ef827d15c73449615a02"
   integrity sha512-PR1SF59zBoP9BZ+41QtbZk6rEYm/e+MvDbIXjdq5SuB4ug/GtKcJXtE4SsTn5IIAiIyTQRrx5Jh5WwTe5tMxWA==
